@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UrbanNest Realty</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body{
+  background:#f5f7fa;
+  color:#111;
+  line-height:1.6;
+}
+
+/* NAVIGATION */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 8%;
+  background:#ffffff;
+  box-shadow:0 2px 10px rgba(0,0,0,0.05);
+  position:sticky;
+  top:0;
+}
+
+nav h2{
+  font-weight:700;
+  color:#0a1f44;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:25px;
+}
+
+nav a{
+  text-decoration:none;
+  color:#333;
+  font-weight:500;
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:0 8%;
+  background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1560518883-ce09059eeffa') center/cover;
+  color:white;
+}
+
+.hero h1{
+  font-size:3rem;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:1.2rem;
+  margin-bottom:30px;
+}
+
+.btn{
+  padding:12px 25px;
+  background:#0a1f44;
+  color:white;
+  border:none;
+  border-radius:5px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* SECTION */
+section{
+  padding:80px 8%;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.section-title h2{
+  font-size:2rem;
+  color:#0a1f44;
+}
+
+/* PROPERTY GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:white;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 4px 15px rgba(0,0,0,0.05);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:20px;
+}
+
+.card-content h3{
+  margin-bottom:10px;
+}
+
+.card-content p{
+  font-size:0.9rem;
+  color:#555;
+}
+
+/* SERVICES */
+.service-card{
+  background:#ffffff;
+  padding:30px;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.05);
+  transition:0.3s;
+}
+
+.service-card:hover{
+  background:#0a1f44;
+  color:white;
+}
+
+.service-card h3{
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+  background:#0a1f44;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+@media(max-width:768px){
+  .hero h1{
+    font-size:2rem;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <h2>UrbanNest</h2>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#properties">Properties</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>Find Your Dream Property & Hire Trusted Services</h1>
+    <p>Buy, Rent, and Book Professional Home Services Easily</p>
+    <a href="#properties" class="btn">Explore Now</a>
+  </div>
+</div>
+
+<!-- PROPERTIES -->
+<section id="properties">
+  <div class="section-title">
+    <h2>Featured Properties</h2>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+      <div class="card-content">
+        <h3>Luxury Duplex</h3>
+        <p>Lagos • 5 Bedrooms • ₦150M</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+      <div class="card-content">
+        <h3>Modern Apartment</h3>
+        <p>Abuja • 3 Bedrooms • ₦75M</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1599423300746-b62533397364">
+      <div class="card-content">
+        <h3>Family Bungalow</h3>
+        <p>Port Harcourt • 4 Bedrooms • ₦60M</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="background:#eef2f7;">
+  <div class="section-title">
+    <h2>Hire Professional Services</h2>
+  </div>
+
+  <div class="grid">
+    <div class="service-card">
+      <h3>Haulage Services</h3>
+      <p>Book trucks for goods transportation.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>House Movers</h3>
+      <p>Professional relocation services.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Cleaners</h3>
+      <p>Home & office cleaning experts.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Lawn Mowers</h3>
+      <p>Garden trimming & maintenance.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Painters</h3>
+      <p>Interior & exterior painting.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>POP Design</h3>
+      <p>Modern ceiling designs & finishing.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Solar Inverter Sellers</h3>
+      <p>Reliable solar & backup power systems.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-title">
+    <h2>Contact Us</h2>
+  </div>
+  <p style="text-align:center;">
+    Email: info@urbannest.com <br>
+    Phone: +234 800 000 0000
+  </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 UrbanNest Realty. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
