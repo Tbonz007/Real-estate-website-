@@ -6,7 +6,6 @@
 <title>UrbanNest Realty</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
-
 /* RESET */
 *{
   margin:0;
@@ -14,13 +13,11 @@
   box-sizing:border-box;
   font-family: 'Inter', sans-serif;
 }
-
 body{
   background:#f5f7fa;
   color:#111;
   line-height:1.6;
 }
-
 /* NAVIGATION */
 nav{
   display:flex;
@@ -32,24 +29,20 @@ nav{
   position:sticky;
   top:0;
 }
-
 nav h2{
   font-weight:700;
   color:#0a1f44;
 }
-
 nav ul{
   list-style:none;
   display:flex;
   gap:25px;
 }
-
 nav a{
   text-decoration:none;
   color:#333;
   font-weight:500;
 }
-
 /* HERO */
 .hero{
   height:90vh;
@@ -62,17 +55,14 @@ nav a{
   url('https://images.unsplash.com/photo-1560518883-ce09059eeffa') center/cover;
   color:white;
 }
-
 .hero h1{
   font-size:3rem;
   margin-bottom:20px;
 }
-
 .hero p{
   font-size:1.2rem;
   margin-bottom:30px;
 }
-
 .btn{
   padding:12px 25px;
   background:#0a1f44;
@@ -82,29 +72,24 @@ nav a{
   text-decoration:none;
   font-weight:600;
 }
-
 /* SECTION */
 section{
   padding:80px 8%;
 }
-
 .section-title{
   text-align:center;
   margin-bottom:50px;
 }
-
 .section-title h2{
   font-size:2rem;
   color:#0a1f44;
 }
-
 /* PROPERTY GRID */
 .grid{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
   gap:25px;
 }
-
 .card{
   background:white;
   border-radius:10px;
@@ -112,30 +97,24 @@ section{
   box-shadow:0 4px 15px rgba(0,0,0,0.05);
   transition:0.3s;
 }
-
 .card:hover{
   transform:translateY(-5px);
 }
-
 .card img{
   width:100%;
   height:200px;
   object-fit:cover;
 }
-
 .card-content{
   padding:20px;
 }
-
 .card-content h3{
   margin-bottom:10px;
 }
-
 .card-content p{
   font-size:0.9rem;
   color:#555;
 }
-
 /* SERVICES */
 .service-card{
   background:#ffffff;
@@ -145,16 +124,13 @@ section{
   box-shadow:0 4px 15px rgba(0,0,0,0.05);
   transition:0.3s;
 }
-
 .service-card:hover{
   background:#0a1f44;
   color:white;
 }
-
 .service-card h3{
   margin-bottom:10px;
 }
-
 /* FOOTER */
 footer{
   background:#0a1f44;
@@ -162,13 +138,11 @@ footer{
   text-align:center;
   padding:30px;
 }
-
 @media(max-width:768px){
   .hero h1{
     font-size:2rem;
   }
 }
-
 </style>
 </head>
 <body>
@@ -198,25 +172,22 @@ footer{
   <div class="section-title">
     <h2>Featured Properties</h2>
   </div>
-
   <div class="grid">
-    <div class="card">
+    <div class="card" data-type="buy">
       <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
       <div class="card-content">
         <h3>Luxury Duplex</h3>
         <p>Lagos • 5 Bedrooms • ₦150M</p>
       </div>
     </div>
-
-    <div class="card">
+    <div class="card" data-type="rent">
       <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
       <div class="card-content">
         <h3>Modern Apartment</h3>
         <p>Abuja • 3 Bedrooms • ₦75M</p>
       </div>
     </div>
-
-    <div class="card">
+    <div class="card" data-type="buy">
       <img src="https://images.unsplash.com/photo-1599423300746-b62533397364">
       <div class="card-content">
         <h3>Family Bungalow</h3>
@@ -231,50 +202,20 @@ footer{
   <div class="section-title">
     <h2>Hire Professional Services</h2>
   </div>
-
   <div class="grid">
-    <div class="service-card">
-      <h3>Haulage Services</h3>
-      <p>Book trucks for goods transportation.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>House Movers</h3>
-      <p>Professional relocation services.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Cleaners</h3>
-      <p>Home & office cleaning experts.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Lawn Mowers</h3>
-      <p>Garden trimming & maintenance.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Painters</h3>
-      <p>Interior & exterior painting.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>POP Design</h3>
-      <p>Modern ceiling designs & finishing.</p>
-    </div>
-
-    <div class="service-card">
-      <h3>Solar Inverter Sellers</h3>
-      <p>Reliable solar & backup power systems.</p>
-    </div>
+    <div class="service-card"><h3>Haulage Services</h3><p>Book trucks for goods transportation.</p></div>
+    <div class="service-card"><h3>House Movers</h3><p>Professional relocation services.</p></div>
+    <div class="service-card"><h3>Cleaners</h3><p>Home & office cleaning experts.</p></div>
+    <div class="service-card"><h3>Lawn Mowers</h3><p>Garden trimming & maintenance.</p></div>
+    <div class="service-card"><h3>Painters</h3><p>Interior & exterior painting.</p></div>
+    <div class="service-card"><h3>POP Design</h3><p>Modern ceiling designs & finishing.</p></div>
+    <div class="service-card"><h3>Solar Inverter Sellers</h3><p>Reliable solar & backup power systems.</p></div>
   </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact">
-  <div class="section-title">
-    <h2>Contact Us</h2>
-  </div>
+  <div class="section-title"><h2>Contact Us</h2></div>
   <p style="text-align:center;">
     Email: info@urbannest.com <br>
     Phone: +234 800 000 0000
@@ -285,6 +226,124 @@ footer{
 <footer>
   <p>© 2026 UrbanNest Realty. All Rights Reserved.</p>
 </footer>
+
+<!-- JAVASCRIPT -->
+<script>
+// MOBILE MENU TOGGLE
+const navToggle = document.createElement("button");
+navToggle.innerText = "Menu";
+navToggle.style.background = "#0a1f44";
+navToggle.style.color = "#fff";
+navToggle.style.border = "none";
+navToggle.style.padding = "8px 12px";
+navToggle.style.cursor = "pointer";
+const nav = document.querySelector("nav ul");
+document.querySelector("nav").appendChild(navToggle);
+navToggle.addEventListener("click", () => {
+  nav.style.display = nav.style.display === "flex" ? "none" : "flex";
+});
+
+// PROPERTY FILTER
+const filterContainer = document.createElement("div");
+filterContainer.style.textAlign = "center";
+filterContainer.style.marginBottom = "30px";
+filterContainer.innerHTML = `
+  <button class="filter-btn" data-type="all">All</button>
+  <button class="filter-btn" data-type="buy">Buy</button>
+  <button class="filter-btn" data-type="rent">Rent</button>
+`;
+document.querySelector("#properties .section-title").after(filterContainer);
+const properties = document.querySelectorAll("#properties .card");
+document.querySelectorAll(".filter-btn").forEach(btn => {
+  btn.style.margin = "5px";
+  btn.style.padding = "8px 15px";
+  btn.style.border = "1px solid #0a1f44";
+  btn.style.cursor = "pointer";
+  btn.addEventListener("click", () => {
+    const type = btn.dataset.type;
+    properties.forEach(property => {
+      if (type === "all" || property.dataset.type === type) {
+        property.style.display = "block";
+      } else {
+        property.style.display = "none";
+      }
+    });
+  });
+});
+
+// SERVICE BOOKING MODAL
+const modal = document.createElement("div");
+modal.style.position = "fixed";
+modal.style.top = "0";
+modal.style.left = "0";
+modal.style.width = "100%";
+modal.style.height = "100%";
+modal.style.background = "rgba(0,0,0,0.7)";
+modal.style.display = "none";
+modal.style.justifyContent = "center";
+modal.style.alignItems = "center";
+modal.innerHTML = `
+  <div style="background:#fff;padding:30px;border-radius:10px;width:300px;text-align:center;">
+    <h3 id="serviceTitle"></h3>
+    <input type="text" placeholder="Your Name" id="clientName" style="width:100%;padding:8px;margin:10px 0;">
+    <button id="bookNow" style="padding:8px 15px;background:#0a1f44;color:#fff;border:none;">Book</button>
+    <br><br>
+    <button id="closeModal" style="background:none;border:none;color:red;cursor:pointer;">Close</button>
+  </div>
+`;
+document.body.appendChild(modal);
+const serviceCards = document.querySelectorAll(".service-card");
+serviceCards.forEach(card => {
+  card.style.cursor = "pointer";
+  card.addEventListener("click", () => {
+    modal.style.display = "flex";
+    document.getElementById("serviceTitle").innerText =
+      card.querySelector("h3").innerText;
+  });
+});
+document.getElementById("closeModal").addEventListener("click", () => {
+  modal.style.display = "none";
+});
+document.getElementById("bookNow").addEventListener("click", () => {
+  const name = document.getElementById("clientName").value;
+  if (name === "") {
+    alert("Please enter your name.");
+  } else {
+    alert("Booking request sent successfully!");
+    modal.style.display = "none";
+  }
+});
+
+// CONTACT FORM
+const contactSection = document.querySelector("#contact");
+const contactForm = document.createElement("form");
+contactForm.innerHTML = `
+  <input type="text" id="contactName" placeholder="Your Name" style="display:block;margin:10px auto;padding:8px;width:250px;">
+  <input type="email" id="contactEmail" placeholder="Your Email" style="display:block;margin:10px auto;padding:8px;width:250px;">
+  <button style="padding:8px 15px;background:#0a1f44;color:#fff;border:none;">Send</button>
+`;
+contactSection.appendChild(contactForm);
+contactForm.addEventListener("submit", function(e){
+  e.preventDefault();
+  const name = document.getElementById("contactName").value;
+  const email = document.getElementById("contactEmail").value;
+  if(name === "" || email === ""){
+    alert("All fields are required.");
+  } else {
+    alert("Message sent successfully!");
+    contactForm.reset();
+  }
+});
+
+// SMOOTH SCROLL
+document.querySelectorAll("nav a").forEach(anchor => {
+  anchor.addEventListener("click", function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute("href"));
+    target.scrollIntoView({ behavior: "smooth" });
+  });
+});
+</script>
 
 </body>
 </html>
